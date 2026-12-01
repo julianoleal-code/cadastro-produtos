@@ -53,3 +53,6 @@ CREATE TABLE produtos (
 ## Observação de Segurança
 
 Este projeto foi desenvolvido com fins acadêmicos utilizando conexão direta do app Expo ao Neon via `@neondatabase/serverless`. Em ambientes de produção, recomenda-se utilizar uma API backend intermediária para manter a string de conexão exclusivamente no servidor.
+
+> **Por que o arquivo `.env` não foi enviado ao GitHub?**  
+> O arquivo `.env` contém a *Connection String* com as credenciais reais (usuário e senha) do banco de dados Neon. Por boas práticas de segurança, ele foi mantido no `.gitignore` e **não foi versionado** para evitar o vazamento da senha do banco em repositório público. Para executar o projeto localmente, basta copiar o arquivo modelo `.env.example` para `.env` e preencher com a sua própria URL do Neon.
